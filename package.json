@@ -1,0 +1,41 @@
+{
+  "name": "deslop-mcp",
+  "version": "1.0.0",
+  "description": "MCP server to detect and remove AI-generated code slop patterns",
+  "main": "dist/index.js",
+  "bin": {
+    "deslop-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "code-quality",
+    "linter",
+    "ai-slop",
+    "cursor",
+    "claude"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
